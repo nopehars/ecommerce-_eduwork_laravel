@@ -1,0 +1,70 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: #f784c5; /* Brave Pink */
+    font-family: "Poppins", sans-serif;
+}
+
+#wrapper {
+    padding-top: calc(50vh - 7.5vmin);
+    text-align: center;
+}
+
+#error403 {
+    width: 90vmin;
+    height: 15vmin;
+    margin: 0 auto;
+    background-color: #1b602f; /* Hero Green */
+    color: #f784c5; /* Brave Pink */
+    font-size: 20vmin;
+    line-height: 20vmin;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6); /* Resistance Blue Glow */
+}
+
+#error403 h1 {
+    margin: 0;
+    position: relative;
+    top: -2vmin;
+}
+
+.subtitle {
+    color: #000072; /* Deep Blue */
+    margin-top: 2vmin;
+    font-size: 5vmin;
+    font-weight: bold;
+}
+
+p.subtitle {
+    color: #000072;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-top: 1.5vmin;
+}
+
+.button-wrapper {
+    margin-top: 3vmin;
+    display: flex;
+    justify-content: center;
+}
+
+.back {
+    background: linear-gradient(90deg, #3b82f6, #1b602f);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+.back:hover {
+    background: linear-gradient(90deg, #1b602f, #3b82f6);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(247, 132, 197, 0.8);
+}
